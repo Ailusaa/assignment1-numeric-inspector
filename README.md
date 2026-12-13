@@ -31,3 +31,25 @@ To run the program, open `numeric_inspector.asm` in SASM. Select NASM and x86-64
 During this assignment, I learned how Assembly works and how to use registers and memory. At first, it was a little difficult, but after writing and testing the code, I understood it better.
 
 I also learned that Assembly is different from C++ because the programmer has more control over the computer's operations. Overall, this assignment helped me understand the basics of low-level programming.
+
+
+
+1. Binary uses 0 and 1, decimal uses 0–9, and hexadecimal uses 0–9 and A–F.
+
+2. 42 in binary is `101010` and in hexadecimal is `2A`.
+
+3. A byte has 8 bits, a word has 16 bits, a doubleword has 32 bits, and a quadword has 64 bits.
+
+4. Unsigned numbers can only be zero or positive. Signed numbers can also be negative.
+
+5. Negative numbers are stored using two's complement. The computer changes the bits and adds 1.
+
+6. Little-endian means that the smallest byte is stored first in memory. My `qword_value` is stored as `88 77 66 55 44 33 22 11`.
+
+7. A register is a small storage place inside the CPU. Memory is used to keep data for the program.
+
+8. MOVZX copies a value into a bigger register and fills the empty bits with zeros.
+
+9. MOV copies data. MOVZX also fills the extra bits with zeros.
+
+10. The instruction pointer shows the next instruction to execute. General-purpose registers store values and results while the program is running.
